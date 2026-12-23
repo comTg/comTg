@@ -7,36 +7,63 @@
 
 <br>
 
-## About Me
+I build desktop, mobile and web apps: **Rust** on the desktop, **Kotlin** on Android, **TypeScript** on the web. Most of them run locally and keep your data on your device.
 
-I'm a long-time GitHub builder with a strong focus on writing clean, functional code. Active since 2017, I spend most of my time in the builder role — turning ideas into working software through commits and direct implementation.
+## Featured Projects
 
-Recent activity shows focused work in **C#**, with a total contribution mix heavy on commits (73.3%) and issue handling. Over the last 90 days I've been active on 8 days across public repositories, primarily pushing code in C#.
-
-My technical foundation spans JavaScript/TypeScript ecosystems, backend work in C#, and systems-level exploration with Rust.
-
----
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <strong><a href="https://github.com/comTg/tool-master-public">Tool Master</a></strong><br>
+      TypeScript • Online toolbox that processes files entirely in your browser<br>
+      <a href="https://tool-master.vercel.app">Try it</a>
+    </td>
+    <td align="center" width="33%">
+      <strong><a href="https://github.com/comTg/topdrawer">topdrawer</a></strong><br>
+      Rust • Pull-down drawer for macOS with clipboard history, a file shelf and notes<br>
+      <a href="https://github.com/comTg/topdrawer/releases/latest">Download</a>
+    </td>
+    <td align="center" width="33%">
+      <strong><a href="https://github.com/comTg/desk-critter">Desk Critter</a></strong><br>
+      Rust • 3D desktop pet that climbs your windows, for macOS and Windows<br>
+      <a href="https://github.com/comTg/desk-critter/releases/latest">Download</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <strong><a href="https://github.com/comTg/my-board-games">棋间</a></strong><br>
+      Kotlin • Seven board games for Android, against the AI or a friend online<br>
+      <a href="https://github.com/comTg/my-board-games/releases/latest">Download</a>
+    </td>
+    <td align="center" width="33%">
+      <strong><a href="https://github.com/comTg/mahjong-stats-public">麻将战绩</a></strong><br>
+      Kotlin • Mahjong score tracking for Android<br>
+      <a href="https://github.com/comTg/mahjong-stats-public/releases/latest">Download</a>
+    </td>
+    <td align="center" width="33%">
+      <strong><a href="https://github.com/comTg/oppo-enco-free4-firmware-lab">OPPO Enco Free4 Firmware Lab</a></strong><br>
+      Python • Earbud firmware analysis and experimental patches
+    </td>
+  </tr>
+</table>
 
 ## Tech Stack
 
-### Languages
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 </p>
-
-### Frontend & Markup
 <p align="center">
+  <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" alt="Vue" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
 </p>
-
----
 
 ## GitHub Stats
 
@@ -47,56 +74,11 @@ My technical foundation spans JavaScript/TypeScript ecosystems, backend work in 
 
 <br>
 
-## Contribution Activity
-
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=comTg&theme=tokyonight&hide_border=true" alt="comTg GitHub Streak" />
 </div>
 
 <br>
-
-## Featured Projects
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <strong><a href="https://github.com/comTg/juejin-autosign">juejin-autosign</a></strong><br>
-      <img src="https://img.shields.io/github/stars/comTg/juejin-autosign?style=flat-square&color=58A6FF" alt="Stars" /><br>
-      JavaScript • 掘金自动签到
-    </td>
-    <td align="center" width="33%">
-      <strong><a href="https://github.com/comTg/Fill-Excel-Online">Fill-Excel-Online</a></strong><br>
-      <img src="https://img.shields.io/github/stars/comTg/Fill-Excel-Online?style=flat-square&color=58A6FF" alt="Stars" /><br>
-      Python • Fill Excel online
-    </td>
-    <td align="center" width="33%">
-      <strong><a href="https://github.com/comTg/svg-converter">svg-converter</a></strong><br>
-      <img src="https://img.shields.io/github/stars/comTg/svg-converter?style=flat-square&color=58A6FF" alt="Stars" /><br>
-      Rust • svg2png, png2svg
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <strong><a href="https://github.com/comTg/snippet-code">snippet-code</a></strong><br>
-      <img src="https://img.shields.io/github/stars/comTg/snippet-code?style=flat-square&color=58A6FF" alt="Stars" /><br>
-      C# • Recently maintained
-    </td>
-    <td align="center" width="33%">
-      <strong><a href="https://github.com/comTg/calendar-notes">calendar-notes</a></strong><br>
-      <img src="https://img.shields.io/github/stars/comTg/calendar-notes?style=flat-square&color=58A6FF" alt="Stars" /><br>
-      TypeScript
-    </td>
-    <td align="center" width="33%">
-      <strong><a href="https://github.com/comTg/note-gen-image-sync">note-gen-image-sync</a></strong><br>
-      <img src="https://img.shields.io/github/stars/comTg/note-gen-image-sync?style=flat-square&color=58A6FF" alt="Stars" /><br>
-      NoteGen sync repository
-    </td>
-  </tr>
-</table>
-
-<br>
-
----
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=comTg&label=Profile%20Views&color=58A6FF&style=flat-square" alt="Profile Views" />
